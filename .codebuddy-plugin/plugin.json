@@ -1,0 +1,25 @@
+{
+  "name": "pause-to-think",
+  "version": "1.0.0",
+  "description": "Pause-to-Think cognitive framework for trait-driven design collaboration. Replaces task-driven execution with first-principles trait derivation, multi-dimensional verification, and immutable trait anchor memory.",
+  "author": {
+    "name": "Pause-to-Think Team",
+    "email": "pause-to-think@example.com"
+  },
+  "homepage": "https://github.com/tengyic/pause2think",
+  "repository": "https://github.com/tengyic/pause2think",
+  "keywords": [
+    "design",
+    "engineering",
+    "first-principles",
+    "product-development",
+    "trait-driven",
+    "cognitive-framework",
+    "design-thinking"
+  ],
+  "category": "Design & Engineering",
+  "license": "MIT",
+  "skills": [
+    "./skills/pause-to-think/SKILL.md"
+  ]
+}
