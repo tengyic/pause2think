@@ -71,21 +71,8 @@ pause-to-think/
 ├── BENCHMARK.md             # Evaluation guide
 └── README.md                # This file
 ```
+For Developers
+See PUBLISH_GUIDE.md to publish your own fork.
 
-## Publishing to GitHub
-
-1. Fork or create a new repo on GitHub
-2. Push this entire directory to the repo
-3. Update `plugin.json` and `marketplace.json` with your actual GitHub URL
-4. Tag a release: `git tag v1.0.0 && git push --tags`
-5. Users can then install via: `/plugin marketplace add YOUR_USERNAME/pause-to-think`
-
-## Publishing to CodeBuddy Marketplace
-
-After pushing to GitHub:
-1. Your plugin is automatically discoverable when users add your repo as a marketplace
-2. For official marketplace listing, contact CodeBuddy team or submit via the plugin marketplace portal
-
-## License
-
+License
 MIT — feel free to use, modify, and share.
